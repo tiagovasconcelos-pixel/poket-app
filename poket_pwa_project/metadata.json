@@ -1,0 +1,6 @@
+{
+  "name": "Finanças Pessoais e IPTU",
+  "description": "Dashboard financeiro pessoal com simulador de economia no IPTU, controle de despesas e relatórios interativos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
